@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Links</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="background-glob"></div>
+    <div class="container">
+        <header>
+            <button id="lang-toggle" class="lang-btn" aria-label="Switch Language">
+                <span class="lang-text">JA/EN</span>
+            </button>
+        </header>
+        
+        <main>
+            <div class="profile-section">
+                <div class="avatar">
+                    <img src="profile.png" alt="Profile Picture">
+                </div>
+                <h1 class="name">ひつじ仙人</h1>
+                <p class="bio" data-ja="プログラミングの神様" data-en="The God of Programming">プログラミングの神様</p>
+                <p class="description" data-ja="迷える子羊たちに、コードの真理を説く。バグ退散、エラー消除。" data-en="Preaching the truth of code to lost lambs. Dispelling bugs, Eliminating errors.">
+                    迷える子羊たちに、コードの真理を説く。バグ退散、エラー消除。
+                </p>
+            </div>
+
+            <div class="links-section">
+                <a href="#" class="link-card">
+                    <div class="icon twitter"></div>
+                    <span data-ja="Twitterでフォロー" data-en="Follow on Twitter">Twitterでフォロー</span>
+                </a>
+                <a href="#" class="link-card">
+                    <div class="icon github"></div>
+                    <span data-ja="GitHubのリポジトリ" data-en="GitHub Repositories">GitHubのリポジトリ</span>
+                </a>
+                <a href="#" class="link-card">
+                    <div class="icon instagram"></div>
+                    <span data-ja="Instagramの写真" data-en="Instagram Photos">Instagramの写真</span>
+                </a>
+                <a href="#" class="link-card">
+                    <div class="icon youtube"></div>
+                    <span data-ja="YouTubeチャンネル" data-en="YouTube Channel">YouTubeチャンネル</span>
+                </a>
+                <a href="#" class="link-card highlight">
+                    <div class="icon portfolio"></div>
+                    <span data-ja="ポートフォリオサイト" data-en="My Portfolio">ポートフォリオサイト</span>
+                </a>
+            </div>
+        </main>
+
+        <footer>
+            <p>&copy; 2026 John Doe. All rights reserved.</p>
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
